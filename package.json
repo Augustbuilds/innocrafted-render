@@ -1,0 +1,15 @@
+{
+  "name": "innocrafted-render",
+  "version": "1.0.0",
+  "description": "Render any innocrafted codes design to video on your own machine: browser designs frame by frame through Chrome, Python designs with their own renderer.",
+  "type": "module",
+  "license": "MIT",
+  "author": "August · innoCrafted (https://x.com/Augustbuilds)",
+  "homepage": "https://codes.innocrafted.com",
+  "repository": { "type": "git", "url": "git+https://github.com/Augustian24/innocrafted-render.git" },
+  "bin": { "innocrafted-render": "render.mjs" },
+  "files": ["render.mjs", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "dependencies": { "playwright-core": "^1.65.0" },
+  "keywords": ["render", "video", "ffmpeg", "canvas", "webgl", "creative-coding", "innocrafted"]
+}
