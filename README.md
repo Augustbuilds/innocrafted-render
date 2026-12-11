@@ -19,15 +19,15 @@ npx innocrafted-render ./pocket-breaker solid-walls
 
 | Design | Repository | How it renders |
 |---|---|---|
-| Woodcut Worlds | [woodcut-worlds](https://github.com/Augustian24/woodcut-worlds) | Browser (WebGL2) |
-| Impossible Instruments | [impossible-instruments](https://github.com/Augustian24/impossible-instruments) | Browser (canvas) |
-| Pocket Breaker | [pocket-breaker](https://github.com/Augustian24/pocket-breaker) | Browser (canvas) |
-| Skyfire | [skyfire](https://github.com/Augustian24/skyfire) | Browser (three.js, built once with Vite) |
-| Skyfire: Afterglow | [skyfire-afterglow](https://github.com/Augustian24/skyfire-afterglow) | Browser (three.js) |
-| Pencil Films | [pencil-films](https://github.com/Augustian24/pencil-films) | Python (OpenCV) |
-| Maths in Motion | [maths-in-motion](https://github.com/Augustian24/maths-in-motion) | Python (Manim) |
-| Stickman Faces | [stickman-faces](https://github.com/Augustian24/stickman-faces) | Python (Skia) |
-| Lamplight | [lamplight](https://github.com/Augustian24/lamplight) | A website template, so there's nothing to render |
+| Woodcut Worlds | [woodcut-worlds](https://github.com/Augustbuilds/woodcut-worlds) | Browser (WebGL2) |
+| Impossible Instruments | [impossible-instruments](https://github.com/Augustbuilds/impossible-instruments) | Browser (canvas) |
+| Pocket Breaker | [pocket-breaker](https://github.com/Augustbuilds/pocket-breaker) | Browser (canvas) |
+| Skyfire | [skyfire](https://github.com/Augustbuilds/skyfire) | Browser (three.js, built once with Vite) |
+| Skyfire: Afterglow | [skyfire-afterglow](https://github.com/Augustbuilds/skyfire-afterglow) | Browser (three.js) |
+| Pencil Films | [pencil-films](https://github.com/Augustbuilds/pencil-films) | Python (OpenCV) |
+| Maths in Motion | [maths-in-motion](https://github.com/Augustbuilds/maths-in-motion) | Python (Manim) |
+| Stickman Faces | [stickman-faces](https://github.com/Augustbuilds/stickman-faces) | Python (Skia) |
+| Lamplight | [lamplight](https://github.com/Augustbuilds/lamplight) | A website template, so there's nothing to render |
 
 ## What you need
 
@@ -54,10 +54,10 @@ rendering, which works but is many times slower. A 12-second 1080 × 1920 clip o
 ## Use it
 
 ```bash
-git clone https://github.com/Augustian24/innocrafted-render.git
+git clone https://github.com/Augustbuilds/innocrafted-render.git
 cd innocrafted-render && npm install
 
-git clone https://github.com/Augustian24/woodcut-worlds.git ../woodcut-worlds
+git clone https://github.com/Augustbuilds/woodcut-worlds.git ../woodcut-worlds
 node render.mjs ../woodcut-worlds --list                   # the examples you can render
 node render.mjs ../woodcut-worlds night-train --seconds 12 # a 12-second loop
 node render.mjs ../woodcut-worlds deep-bell --size 2160x3840 --fps 60 --out deep-bell-4k.mp4
@@ -79,7 +79,7 @@ node render.mjs ../woodcut-worlds deep-bell --size 2160x3840 --fps 60 --out deep
 If you use an AI agent that can run code in the cloud — Claude, ChatGPT with Codex, Gemini, or your company's own
 agent — it can do all of this for you. Paste:
 
-> Clone https://github.com/Augustian24/innocrafted-render and https://github.com/Augustian24/pocket-breaker. Install
+> Clone https://github.com/Augustbuilds/innocrafted-render and https://github.com/Augustbuilds/pocket-breaker. Install
 > Node 20, FFmpeg and Chromium if they're missing, run `npm install` in innocrafted-render, then
 > `node render.mjs ../pocket-breaker solid-walls --seconds 12`, and send me the MP4.
 

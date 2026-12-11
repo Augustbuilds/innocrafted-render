@@ -47,7 +47,7 @@ if (opt.help || !positionals.length) { console.log(HELP); process.exit(positiona
 
 const folder = resolve(positionals[0]);
 const skillFile = join(folder, 'skill.json');
-if (!existsSync(skillFile)) fail(`No skill.json in ${folder}. Point me at a design folder, such as a clone of github.com/Augustian24/pocket-breaker.`);
+if (!existsSync(skillFile)) fail(`No skill.json in ${folder}. Point me at a design folder, such as a clone of github.com/Augustbuilds/pocket-breaker.`);
 const skill = JSON.parse(readFileSync(skillFile, 'utf8'));
 const examples = skill.examples || [];
 

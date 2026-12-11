@@ -6,7 +6,7 @@
   "license": "MIT",
   "author": "August · innoCrafted (https://x.com/Augustbuilds)",
   "homepage": "https://codes.innocrafted.com",
-  "repository": { "type": "git", "url": "git+https://github.com/Augustian24/innocrafted-render.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/Augustbuilds/innocrafted-render.git" },
   "bin": { "innocrafted-render": "render.mjs" },
   "files": ["render.mjs", "README.md", "LICENSE"],
   "engines": { "node": ">=20" },
